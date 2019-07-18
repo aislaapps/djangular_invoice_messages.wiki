@@ -48,7 +48,7 @@
 
         pip install Django
 
-### Start a Project and name it 
+### Start a Project
 
         djang-admin startproject <project name>
 
@@ -60,10 +60,10 @@
         python manage.py runserver
         http://127.0.0.1:8000/
 
-### Create an App and name it overflow
+### Create an App
 
         cd <project name>
-        python manage.py startapp overflow
+        python manage.py startapp <app name>
 
 ### Create a dummy view
 
