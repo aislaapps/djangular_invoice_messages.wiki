@@ -16,9 +16,9 @@
           |-Angular project
        |- api
 
-# Creating Django Project
+# Creating the Django Project
 
-### Prerquisites:
+### Prerequisites:
         pyenv 
         pyenv-virtualenv
         python 3.6.8
@@ -91,9 +91,9 @@
             http://127.0.0.1:8000/overflow/
 
 
-# Create Angular Frontend in the Django Project
+# Create the Angular Frontend in the Django Project
 
-    You should be inside <project name> at the same level of manage.py
+    You should be inside <project name>, at the same level of manage.py
     if not:
         cd <project name>
 
