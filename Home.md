@@ -67,13 +67,12 @@
 
         (this will create your <project name> folders and your files in it)
 
-### Create your .python-version file in the django project (ie: project name=djangular_invoice_messages)
+### Create your .python-version file 
+    In the django project:
 
-#### cd to django project
-    cd djangular_invoice_messages
-#### Save environment content 3.6.8/envs/djangular_invoice_messages to .python-version
+    cd <project name>
     vi .python-version
-#### close and open terminal and go back to the project
+        type 3.6.8/envs/djangular_invoice_messages and save
 
 
 ### Test run
