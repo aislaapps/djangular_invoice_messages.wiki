@@ -25,16 +25,29 @@
         node.js
         angular
 
-### Create Virtual Env
+### Create Virtual Env and Activate
+#### Step 1: Create Virtual Env
         pyenv virtualenv 3.6.8 <project name>
+
+        this will create your env as (ie: project name = water-overflow):
+        3.6.8/envs/water-overflow
+
+#### Step 2: Open a new file, type content and save as .python-version
+        3.6.8/envs/water-overflow
+
+#### Step 3: To activate the virtualenv
+        - close your terminal, and open a new one
+        - cd to where your .python-version was saved    
+
+#### Step 4: Proceed to 'Check if django is in VirtualeEnv' step
         
-### Activate Virtual Env
+##### Activating Virtual Env (optional)
         pyenv activate <project name>
 
         same as:
         source /Users/yourhome/.pyenv/versions/3.6.8/envs/<project name>/bin/activate
 
-### Make your virtualenv local
+##### Making your virtualenv local (optional)
         pyenv local
 
         (this will create a .python-version with your virtualenv version/name)
@@ -53,6 +66,10 @@
         djang-admin startproject <project name>
 
         (this will create your <project name> folders and your files in it)
+
+### Create your .python-version file in the django project (ie: project name = 
+    cd <project name>
+
 
 ### Test run
 
