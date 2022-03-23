@@ -207,7 +207,7 @@
 
         Build your Angular Project
 
-            cd frontend/water-overflow
+            cd frontend/invoice_messages
             ng build
 
 
@@ -216,7 +216,7 @@
     Create a blank Repo in github:
         aislaapps
 
-    To commit all codes from django to frontend folders, we need to remove .git folder in frontend/water-overflow 
+    To commit all codes from django to frontend folders, we need to remove .git folder in frontend/invoice_messages
     Angular has auto git init the folders on creation.
 
         cd frontend/<project name>
