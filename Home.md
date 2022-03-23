@@ -29,11 +29,11 @@
 #### Step 1: Create Virtual Env
         pyenv virtualenv 3.6.8 <project name>
 
-        this will create your env as (ie: project name = water-overflow):
-        3.6.8/envs/water-overflow
+        this will create your env as (ie: project name=djangular_invoice_messages):
+        3.6.8/envs/djangular_invoice_messages
 
 #### Step 2: Open a new file, type content and save as .python-version
-        3.6.8/envs/water-overflow
+        3.6.8/envs/djangular_invoice_messages
 
 #### Step 3: To activate the virtualenv
         - close your terminal, and open a new one
@@ -63,12 +63,17 @@
 
 ### Start a Project
 
-        djang-admin startproject <project name>
+        django-admin startproject <project name>
 
         (this will create your <project name> folders and your files in it)
 
-### Create your .python-version file in the django project (ie: project name = 
-    cd <project name>
+### Create your .python-version file in the django project (ie: project name=djangular_invoice_messages)
+
+#### cd to django project
+    cd djangular_invoice_messages
+#### Save environment content 3.6.8/envs/djangular_invoice_messages to .python-version
+    vi .python-version
+#### close and open terminal and go back to the project
 
 
 ### Test run
