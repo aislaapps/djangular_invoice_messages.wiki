@@ -111,6 +111,20 @@
         Test run
             http://127.0.0.1:8000/overflow/
 
+### Accessing Django Admin screen
+
+#### Migrate to create all the default tables
+
+     manage.py migrate
+
+#### Create Super User
+     manage.py createsuperuser
+
+#### Launch admin
+
+     http://127.0.0.1:8000/admin
+
+
 
 # Create the Angular Frontend in the Django Project
 
